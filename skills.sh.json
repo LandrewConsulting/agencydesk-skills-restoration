@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "AgencyDesk Skills — Restoration Contractors Back Office (free sample)",
+      "description": "Clerical restoration contractor skill checking daily drying-log entries (moisture, RH, temperature, equipment, technician) against your own expected fields and date range, from AgencyDesk Skills by L&M Consulting. Internal drafts only; requires project manager, estimator, or owner review.",
+      "skills": [
+        "daily-drying-log-check"
+      ]
+    }
+  ]
+}
