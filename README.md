@@ -1,5 +1,6 @@
+same
 <p align="center">
-  <img src="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/c059e319-ea19-4aff-9b6c-39797f90a2b4/4cc8ef14-a6b3-4117-b3a6-167007cddb5c/logo-1797818252273-0.webp" alt="AgencyDesk Restoration Contractors Back Office" width="180" height="180" />
+  <img src="https://geeduzbsatvodnlijqfs.supabase.co/storage/v1/object/public/product-media/c059e319-ea19-4aff-9b6c-39797f90a2b4/4cc8ef14-a6b3-4117-b3a6-167007cddb5c/logo-1797953284354-0.webp" alt="AgencyDesk Restoration Contractors Back Office" width="180" height="180" />
 </p>
 
 # AgencyDesk Skills — Restoration Contractors Back Office (Free Sample)
